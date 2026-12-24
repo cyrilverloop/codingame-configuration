@@ -1,0 +1,53 @@
+{
+    "path": "easy/AntOnACube",
+    "name": "Ant on a cube",
+    "alphanumName": "AntOnACube",
+    "link": "https://www.codingame.com/ide/puzzle/ant-on-a-cube",
+    "tests": [
+        {
+            "name": "Across an edge",
+            "alphanumName": "AcrossAnEdge",
+            "file": "01 - Across an edge.txt"
+        },
+        {
+            "name": "Across a face",
+            "alphanumName": "AcrossAFace",
+            "file": "02 - Across a face.txt"
+        },
+        {
+            "name": "Opposite corners",
+            "alphanumName": "OppositeCorners",
+            "file": "03 - Opposite corners.txt"
+        },
+        {
+            "name": "Edge round trip",
+            "alphanumName": "EdgeRoundTrip",
+            "file": "04 - Edge round trip.txt"
+        },
+        {
+            "name": "Face round trip",
+            "alphanumName": "FaceRoundTrip",
+            "file": "05 - Face round trip.txt"
+        },
+        {
+            "name": "Random tour 1",
+            "alphanumName": "RandomTour1",
+            "file": "06 - Random tour 1.txt"
+        },
+        {
+            "name": "Random tour 2",
+            "alphanumName": "RandomTour2",
+            "file": "07 - Random tour 2.txt"
+        },
+        {
+            "name": "Random tour 3",
+            "alphanumName": "RandomTour3",
+            "file": "08 - Random tour 3.txt"
+        },
+        {
+            "name": "Random tour 4",
+            "alphanumName": "RandomTour4",
+            "file": "09 - Random tour 4.txt"
+        }
+    ]
+}
