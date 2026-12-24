@@ -1,0 +1,58 @@
+{
+    "path": "easy/EgyptianFractions",
+    "name": "Egyptian fractions",
+    "alphanumName": "EgyptianFractions",
+    "link": "https://www.codingame.com/ide/puzzle/egyptian-fractions",
+    "tests": [
+        {
+            "name": "Example",
+            "alphanumName": "Example",
+            "file": "01 - Example.txt"
+        },
+        {
+            "name": "One stays one",
+            "alphanumName": "OneStaysOne",
+            "file": "02 - One stays one.txt"
+        },
+        {
+            "name": "Reducing the input",
+            "alphanumName": "ReducingTheInput",
+            "file": "03 - Reducing the input.txt"
+        },
+        {
+            "name": "Unit fraction",
+            "alphanumName": "UnitFraction",
+            "file": "04 - Unit fraction.txt"
+        },
+        {
+            "name": "Greater than 1",
+            "alphanumName": "GreaterThan1",
+            "file": "05 - Greater than 1.txt"
+        },
+        {
+            "name": "Even greater than 1",
+            "alphanumName": "EvenGreaterThan1",
+            "file": "06 - Even greater than 1.txt"
+        },
+        {
+            "name": "Much greater than 1",
+            "alphanumName": "MuchGreaterThan1",
+            "file": "07 - Much greater than 1.txt"
+        },
+        {
+            "name": "A harmonic number",
+            "alphanumName": "AHarmonicNumber",
+            "file": "08 - A harmonic number.txt"
+        },
+        {
+            "name": "Larger inputs",
+            "alphanumName": "LargerInputs",
+            "file": "09 - Larger inputs.txt"
+        },
+        {
+            "name": "Even larger inputs",
+            "alphanumName": "EvenLargerInputs",
+            "file": "10 - Even larger inputs.txt"
+        }
+    ]
+}
