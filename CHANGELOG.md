@@ -6,6 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 ### Added
+- configuration for "Image Recovery Department".
 - configuration for "Egyptian fractions".
 - configuration for "Counting Knister Scores".
 - configuration for "Ant on a cube".

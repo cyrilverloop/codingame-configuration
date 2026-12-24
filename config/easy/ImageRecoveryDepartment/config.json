@@ -1,0 +1,53 @@
+{
+    "path": "easy/ImageRecoveryDepartment",
+    "name": "Image Recovery Department",
+    "alphanumName": "ImageRecoveryDepartment",
+    "link": "https://www.codingame.com/ide/puzzle/image-recovery-department",
+    "tests": [
+        {
+            "name": "Angel 1 (jgs)",
+            "alphanumName": "Angel1Jgs",
+            "file": "01 - Angel 1 (jgs).txt"
+        },
+        {
+            "name": "Ghost 1 (jgs)",
+            "alphanumName": "Ghost1Jgs",
+            "file": "02 - Ghost 1 (jgs).txt"
+        },
+        {
+            "name": "Cat (cthorpe)",
+            "alphanumName": "CatCthorpe",
+            "file": "03 - Cat (cthorpe).txt"
+        },
+        {
+            "name": "Castle (judy)",
+            "alphanumName": "CastleJudy",
+            "file": "04 - Castle (judy).txt"
+        },
+        {
+            "name": "Pattern 1",
+            "alphanumName": "Pattern1",
+            "file": "05 - Pattern 1.txt"
+        },
+        {
+            "name": "Puzzle Pieces (myflix)",
+            "alphanumName": "PuzzlePiecesMyflix",
+            "file": "06 - Puzzle Pieces (myflix).txt"
+        },
+        {
+            "name": "frogs (hrr)",
+            "alphanumName": "frogsHrr",
+            "file": "07 - frogs (hrr).txt"
+        },
+        {
+            "name": "Guitar (jorn)",
+            "alphanumName": "GuitarJorn",
+            "file": "08 - Guitar (jorn).txt"
+        },
+        {
+            "name": "the ASCII numbers (1,2,3,4) (magodin)",
+            "alphanumName": "theASCIINumbers1234Magodin",
+            "file": "09 - the ASCII numbers (1,2,3,4) (magodin).txt"
+        }
+    ]
+}
