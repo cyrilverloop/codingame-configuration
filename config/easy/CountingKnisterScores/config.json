@@ -1,0 +1,73 @@
+{
+    "path": "easy/CountingKnisterScores",
+    "name": "Counting Knister Scores",
+    "alphanumName": "CountingKnisterScores",
+    "link": "https://www.codingame.com/ide/puzzle/counting-knister-scores",
+    "tests": [
+        {
+            "name": "Pair",
+            "alphanumName": "Pair",
+            "file": "01 - Pair.txt"
+        },
+        {
+            "name": "Two pairs",
+            "alphanumName": "TwoPairs",
+            "file": "02 - Two pairs.txt"
+        },
+        {
+            "name": "Three of a kind",
+            "alphanumName": "ThreeOfAKind",
+            "file": "03 - Three of a kind.txt"
+        },
+        {
+            "name": "Full house",
+            "alphanumName": "FullHouse",
+            "file": "04 - Full house.txt"
+        },
+        {
+            "name": "Four of a kind",
+            "alphanumName": "FourOfAKind",
+            "file": "05 - Four of a kind.txt"
+        },
+        {
+            "name": "Five of a kind",
+            "alphanumName": "FiveOfAKind",
+            "file": "06 - Five of a kind.txt"
+        },
+        {
+            "name": "Straight with 7",
+            "alphanumName": "StraightWith7",
+            "file": "07 - Straight with 7.txt"
+        },
+        {
+            "name": "Straight without 7",
+            "alphanumName": "StraightWithout7",
+            "file": "08 - Straight without 7.txt"
+        },
+        {
+            "name": "No combination",
+            "alphanumName": "NoCombination",
+            "file": "09 - No combination.txt"
+        },
+        {
+            "name": "Diagonals count double",
+            "alphanumName": "DiagonalsCountDouble",
+            "file": "10 - Diagonals count double.txt"
+        },
+        {
+            "name": "All combinations",
+            "alphanumName": "AllCombinations",
+            "file": "11 - All combinations.txt"
+        },
+        {
+            "name": "Rulebook example",
+            "alphanumName": "RulebookExample",
+            "file": "12 - Rulebook example.txt"
+        },
+        {
+            "name": "Perfect scorecard",
+            "alphanumName": "PerfectScorecard",
+            "file": "13 - Perfect scorecard.txt"
+        }
+    ]
+}
